@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://caring-messages-013248.framer.app/sitemap.xml
